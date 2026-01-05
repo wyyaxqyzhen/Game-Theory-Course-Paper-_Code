@@ -5,18 +5,18 @@ The uploaded code folders include both MATLAB and Python implementations for eac
 
 Please follow the steps below to set up the environment and run the experiments.
 
-### Step 1: Download the Code
+## Step 1: Download the Code
 
 Download the entire repository to your local machine and extract it to a working directory.
 ## Step 2: Install Required Environments and Dependencies
 
 Before running the experiments, make sure the following environments are properly installed on your local machine.
 
-### 1. MATLAB Environment
+### MATLAB Environment
 - Install a compatible version of **MATLAB** (version requirements, if any, are specified in the code or comments).
 - Ensure that required MATLAB toolboxes used in the experiments are available.
 
-### 2. Python Environment
+### Python Environment
 - Install **Python 3.x** on your system.
 - It is recommended to use a virtual environment (`venv` or `conda`) to manage dependencies.
 
